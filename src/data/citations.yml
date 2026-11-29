@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-11-22'
+  last_updated: '2026-11-29'
 papers:
   fC9DrioAAAAJ:-f6ydRqryjwC:
-    citations: 54
+    citations: 57
     title: 'Software architecture meets llms: A systematic literature review'
     year: '2025'
   fC9DrioAAAAJ:0EnyYjriUFMC:
@@ -14,7 +14,7 @@ papers:
     title: Towards consistency analysis between formal and informal software architecture artefacts
     year: '2019'
   fC9DrioAAAAJ:3fE2CSJIrl8C:
-    citations: 7
+    citations: 8
     title: A taxonomy for design decisions in software architecture documentation
     year: '2022'
   fC9DrioAAAAJ:4DMP91E08xMC:
@@ -22,7 +22,7 @@ papers:
     title: Combining Knowledge Graphs and Large Language Models to Ease Knowledge Access in Software Architecture Research.
     year: '2024'
   fC9DrioAAAAJ:4JMBOYKVnBMC:
-    citations: 38
+    citations: 42
     title: A research roadmap for augmenting software engineering processes and software products with generative AI
     year: '2026'
   fC9DrioAAAAJ:4TOpqqG69KYC:
@@ -42,7 +42,7 @@ papers:
     title: Replication Package of" Evaluation Methods and Replicability of Software Architecture Research Objects"
     year: '2022'
   fC9DrioAAAAJ:9ZlFYXVOiuMC:
-    citations: 53
+    citations: 57
     title: Requirements traceability link recovery via retrieval-augmented generation
     year: '2025'
   fC9DrioAAAAJ:9yKSN-GCB0IC:
@@ -58,7 +58,7 @@ papers:
     title: 'The ARDoCo Tool Landscape: REST API, TraceView, and TraceViz for Architecture Traceability'
     year: '2026'
   fC9DrioAAAAJ:HDshCWvjkbEC:
-    citations: 12
+    citations: 13
     title: 'Beyond retrieval: A study of using llm ensembles for candidate filtering in requirements traceability'
     year: '2025'
   fC9DrioAAAAJ:IWHjjKOFINEC:
@@ -79,8 +79,8 @@ papers:
     year: '2022'
   fC9DrioAAAAJ:L8Ckcad2t8MC:
     citations: 0
-    title: Recovering Trace Links In Software Architecture Documentation
-    year: '2025'
+    title: 'Recovering Trace Links In Software Architecture Documentation: The Karlsruhe Series on Software Design and Quality/Ed. by Prof. Dr. Ralf Reussner'
+    year: '2026'
   fC9DrioAAAAJ:LkGwnXOMwfcC:
     citations: 37
     title: Tracelink recovery for software architecture documentation
@@ -150,7 +150,7 @@ papers:
     title: "Does BERT Understand Code? \u2013 An Exploratory Study On The Detection Of Architectural Tactics In Code"
     year: '2020'
   fC9DrioAAAAJ:Wp0gIr-vW9MC:
-    citations: 35
+    citations: 36
     title: Enabling Architecture Traceability by LLM-based Architecture Component Name Extraction
     year: '2025'
   fC9DrioAAAAJ:Y0pCki6q_DkC:
@@ -186,7 +186,7 @@ papers:
     title: "Supplementary material of \u201CNoRBERT: transfer learning for requirements classification"
     year: '2020'
   fC9DrioAAAAJ:aqlVkmm33-oC:
-    citations: 35
+    citations: 38
     title: Requirements classification for traceability link recovery
     year: '2024'
   fC9DrioAAAAJ:bEWYMUwI8FkC:
@@ -202,7 +202,7 @@ papers:
     title: "Themenextraktion zur Dom\xE4nenauswahl f\xFCr Programmierung in nat\xFCrlicher Sprache"
     year: '2018'
   fC9DrioAAAAJ:dhFuZR0502QC:
-    citations: 38
+    citations: 39
     title: 'Do large language models contain software architectural knowledge?: An exploratory case study with gpt'
     year: '2025'
   fC9DrioAAAAJ:e5wmG9Sq2KIC:
@@ -210,7 +210,7 @@ papers:
     title: 'HubLink: A Novel Question Answering Retrieval Approach over Knowledge Graphs.'
     year: '2025'
   fC9DrioAAAAJ:eQOLeE2rZwMC:
-    citations: 346
+    citations: 351
     title: 'Norbert: Transfer learning for requirements classification'
     year: '2020'
   fC9DrioAAAAJ:hC7cP41nSMkC:
@@ -254,19 +254,15 @@ papers:
     title: Establishing a Benchmark Dataset for Traceability Link Recovery Between
     year: '2023'
   fC9DrioAAAAJ:mVmsd5A6BfQC:
-    citations: 84
+    citations: 88
     title: 'LiSSA: toward generic traceability link recovery through retrieval-augmented generation'
     year: '2025'
-  fC9DrioAAAAJ:ns9cj8rnVeAC:
-    citations: 0
-    title: 'Recovering Trace Links In Software Architecture Documentation: The Karlsruhe Series on Software Design and Quality/Ed. by Prof. Dr. Ralf Reussner'
-    year: '2026'
   fC9DrioAAAAJ:qUcmZB5y_30C:
     citations: 0
     title: ICSA 2025
     year: Unknown Year
   fC9DrioAAAAJ:qxL8FJ1GzNcC:
-    citations: 35
+    citations: 37
     title: Recovering trace links between software documentation and code
     year: '2024'
   fC9DrioAAAAJ:r0BpntZqJG4C:
