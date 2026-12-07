@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-11-29'
+  last_updated: '2026-12-07'
 papers:
   fC9DrioAAAAJ:-f6ydRqryjwC:
-    citations: 57
+    citations: 59
     title: 'Software architecture meets llms: A systematic literature review'
     year: '2025'
   fC9DrioAAAAJ:0EnyYjriUFMC:
@@ -22,7 +22,7 @@ papers:
     title: Combining Knowledge Graphs and Large Language Models to Ease Knowledge Access in Software Architecture Research.
     year: '2024'
   fC9DrioAAAAJ:4JMBOYKVnBMC:
-    citations: 42
+    citations: 43
     title: A research roadmap for augmenting software engineering processes and software products with generative AI
     year: '2026'
   fC9DrioAAAAJ:4TOpqqG69KYC:
@@ -42,7 +42,7 @@ papers:
     title: Replication Package of" Evaluation Methods and Replicability of Software Architecture Research Objects"
     year: '2022'
   fC9DrioAAAAJ:9ZlFYXVOiuMC:
-    citations: 57
+    citations: 59
     title: Requirements traceability link recovery via retrieval-augmented generation
     year: '2025'
   fC9DrioAAAAJ:9yKSN-GCB0IC:
@@ -79,7 +79,7 @@ papers:
     year: '2022'
   fC9DrioAAAAJ:L8Ckcad2t8MC:
     citations: 0
-    title: 'Recovering Trace Links In Software Architecture Documentation: The Karlsruhe Series on Software Design and Quality/Ed. by Prof. Dr. Ralf Reussner'
+    title: Recovering Trace Links In Software Architecture Documentation
     year: '2026'
   fC9DrioAAAAJ:LkGwnXOMwfcC:
     citations: 37
@@ -126,7 +126,7 @@ papers:
     title: 'ExArch: Enabling Architecture Traceability by LLM-based Architecture Component Name Extraction'
     year: '2026'
   fC9DrioAAAAJ:TQgYirikUcIC:
-    citations: 10
+    citations: 11
     title: 'LLMs for Software Architecture Knowledge: A Comparative Analysis Among Seven LLMs'
     year: '2025'
   fC9DrioAAAAJ:Tyk-4Ss8FVUC:
@@ -186,7 +186,7 @@ papers:
     title: "Supplementary material of \u201CNoRBERT: transfer learning for requirements classification"
     year: '2020'
   fC9DrioAAAAJ:aqlVkmm33-oC:
-    citations: 38
+    citations: 39
     title: Requirements classification for traceability link recovery
     year: '2024'
   fC9DrioAAAAJ:bEWYMUwI8FkC:
@@ -210,7 +210,7 @@ papers:
     title: 'HubLink: A Novel Question Answering Retrieval Approach over Knowledge Graphs.'
     year: '2025'
   fC9DrioAAAAJ:eQOLeE2rZwMC:
-    citations: 351
+    citations: 354
     title: 'Norbert: Transfer learning for requirements classification'
     year: '2020'
   fC9DrioAAAAJ:hC7cP41nSMkC:
@@ -254,7 +254,7 @@ papers:
     title: Establishing a Benchmark Dataset for Traceability Link Recovery Between
     year: '2023'
   fC9DrioAAAAJ:mVmsd5A6BfQC:
-    citations: 88
+    citations: 91
     title: 'LiSSA: toward generic traceability link recovery through retrieval-augmented generation'
     year: '2025'
   fC9DrioAAAAJ:qUcmZB5y_30C:
@@ -262,7 +262,7 @@ papers:
     title: ICSA 2025
     year: Unknown Year
   fC9DrioAAAAJ:qxL8FJ1GzNcC:
-    citations: 37
+    citations: 38
     title: Recovering trace links between software documentation and code
     year: '2024'
   fC9DrioAAAAJ:r0BpntZqJG4C:
