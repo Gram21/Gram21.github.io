@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-12-16'
+  last_updated: '2026-12-26'
 papers:
   fC9DrioAAAAJ:-f6ydRqryjwC:
-    citations: 60
+    citations: 63
     title: 'Software architecture meets llms: A systematic literature review'
     year: '2025'
   fC9DrioAAAAJ:0EnyYjriUFMC:
-    citations: 45
+    citations: 48
     title: Evaluation methods and replicability of software architecture research objects
     year: '2022'
   fC9DrioAAAAJ:2osOgNQ5qMEC:
@@ -14,15 +14,15 @@ papers:
     title: Towards consistency analysis between formal and informal software architecture artefacts
     year: '2019'
   fC9DrioAAAAJ:3fE2CSJIrl8C:
-    citations: 7
+    citations: 8
     title: A taxonomy for design decisions in software architecture documentation
     year: '2022'
   fC9DrioAAAAJ:4DMP91E08xMC:
-    citations: 9
+    citations: 10
     title: Combining Knowledge Graphs and Large Language Models to Ease Knowledge Access in Software Architecture Research.
     year: '2024'
   fC9DrioAAAAJ:4JMBOYKVnBMC:
-    citations: 43
+    citations: 44
     title: A research roadmap for augmenting software engineering processes and software products with generative AI
     year: '2026'
   fC9DrioAAAAJ:4TOpqqG69KYC:
@@ -42,11 +42,11 @@ papers:
     title: Replication Package of" Evaluation Methods and Replicability of Software Architecture Research Objects"
     year: '2022'
   fC9DrioAAAAJ:9ZlFYXVOiuMC:
-    citations: 61
+    citations: 63
     title: Requirements traceability link recovery via retrieval-augmented generation
     year: '2025'
   fC9DrioAAAAJ:9yKSN-GCB0IC:
-    citations: 26
+    citations: 27
     title: Towards consistency checking between software architecture and informal documentation
     year: '2019'
   fC9DrioAAAAJ:BqipwSGYUEgC:
@@ -58,7 +58,7 @@ papers:
     title: 'The ARDoCo Tool Landscape: REST API, TraceView, and TraceViz for Architecture Traceability'
     year: '2026'
   fC9DrioAAAAJ:HDshCWvjkbEC:
-    citations: 13
+    citations: 14
     title: 'Beyond retrieval: A study of using llm ensembles for candidate filtering in requirements traceability'
     year: '2025'
   fC9DrioAAAAJ:IWHjjKOFINEC:
@@ -74,15 +74,15 @@ papers:
     title: 'AutoPCM: Automated Generation of Architectural Performance Models from Early Design Artifacts using LLM Agents'
     year: '2026'
   fC9DrioAAAAJ:KlAtU1dfN6UC:
-    citations: 24
+    citations: 25
     title: Establishing a benchmark dataset for traceability link recovery between software architecture documentation and models
     year: '2022'
   fC9DrioAAAAJ:L8Ckcad2t8MC:
     citations: 0
-    title: Recovering Trace Links In Software Architecture Documentation
+    title: 'Recovering Trace Links In Software Architecture Documentation: The Karlsruhe Series on Software Design and Quality/Ed. by Prof. Dr. Ralf Reussner'
     year: '2026'
   fC9DrioAAAAJ:LkGwnXOMwfcC:
-    citations: 37
+    citations: 39
     title: Tracelink recovery for software architecture documentation
     year: '2021'
   fC9DrioAAAAJ:M3NEmzRMIkIC:
@@ -90,7 +90,7 @@ papers:
     title: Dataset for" Evaluation Methods and Replicability of Software Architecture Research Objects"
     year: '2022'
   fC9DrioAAAAJ:M3ejUd6NZC8C:
-    citations: 3
+    citations: 4
     title: Automated reverse engineering of the technology-induced software system structure
     year: '2023'
   fC9DrioAAAAJ:MXK_kJrjxJIC:
@@ -126,7 +126,7 @@ papers:
     title: 'ExArch: Enabling Architecture Traceability by LLM-based Architecture Component Name Extraction'
     year: '2026'
   fC9DrioAAAAJ:TQgYirikUcIC:
-    citations: 11
+    citations: 12
     title: 'LLMs for Software Architecture Knowledge: A Comparative Analysis Among Seven LLMs'
     year: '2025'
   fC9DrioAAAAJ:Tyk-4Ss8FVUC:
@@ -150,7 +150,7 @@ papers:
     title: "Does BERT Understand Code? \u2013 An Exploratory Study On The Detection Of Architectural Tactics In Code"
     year: '2020'
   fC9DrioAAAAJ:Wp0gIr-vW9MC:
-    citations: 36
+    citations: 37
     title: Enabling Architecture Traceability by LLM-based Architecture Component Name Extraction
     year: '2025'
   fC9DrioAAAAJ:Y0pCki6q_DkC:
@@ -170,7 +170,7 @@ papers:
     title: 'Responsible and Sustainable AI: Considering Energy Consumption in Automated Text Classification Evaluation Tasks'
     year: '2025'
   fC9DrioAAAAJ:Zph67rFs4hoC:
-    citations: 26
+    citations: 27
     title: Detecting inconsistencies in software architecture documentation using traceability link recovery
     year: '2023'
   fC9DrioAAAAJ:_FxGoFyzp5QC:
@@ -186,7 +186,7 @@ papers:
     title: "Supplementary material of \u201CNoRBERT: transfer learning for requirements classification"
     year: '2020'
   fC9DrioAAAAJ:aqlVkmm33-oC:
-    citations: 40
+    citations: 41
     title: Requirements classification for traceability link recovery
     year: '2024'
   fC9DrioAAAAJ:bEWYMUwI8FkC:
@@ -202,7 +202,7 @@ papers:
     title: "Themenextraktion zur Dom\xE4nenauswahl f\xFCr Programmierung in nat\xFCrlicher Sprache"
     year: '2018'
   fC9DrioAAAAJ:dhFuZR0502QC:
-    citations: 40
+    citations: 41
     title: 'Do large language models contain software architectural knowledge?: An exploratory case study with gpt'
     year: '2025'
   fC9DrioAAAAJ:e5wmG9Sq2KIC:
@@ -210,7 +210,7 @@ papers:
     title: 'HubLink: A Novel Question Answering Retrieval Approach over Knowledge Graphs.'
     year: '2025'
   fC9DrioAAAAJ:eQOLeE2rZwMC:
-    citations: 355
+    citations: 361
     title: 'Norbert: Transfer learning for requirements classification'
     year: '2020'
   fC9DrioAAAAJ:hC7cP41nSMkC:
@@ -230,7 +230,7 @@ papers:
     title: Introducing an evaluation method for taxonomies
     year: '2022'
   fC9DrioAAAAJ:iH-uZ7U-co4C:
-    citations: 4
+    citations: 5
     title: 'From scattered to structured: A vision for automating architectural knowledge management'
     year: '2026'
   fC9DrioAAAAJ:isC4tDSrTZIC:
@@ -238,7 +238,7 @@ papers:
     title: 'Architecture in the Cradle: Early Warning of Architectural Decay with ArchGuard'
     year: '2026'
   fC9DrioAAAAJ:j3f4tGmQtD8C:
-    citations: 10
+    citations: 11
     title: "Who\u2019s Who? LLM-assisted Software Traceability with Architecture Entity Recognition"
     year: '2025'
   fC9DrioAAAAJ:kNdYIx-mwKoC:
@@ -254,7 +254,7 @@ papers:
     title: Establishing a Benchmark Dataset for Traceability Link Recovery Between
     year: '2023'
   fC9DrioAAAAJ:mVmsd5A6BfQC:
-    citations: 90
+    citations: 95
     title: 'LiSSA: toward generic traceability link recovery through retrieval-augmented generation'
     year: '2025'
   fC9DrioAAAAJ:qUcmZB5y_30C:
@@ -262,7 +262,7 @@ papers:
     title: ICSA 2025
     year: Unknown Year
   fC9DrioAAAAJ:qxL8FJ1GzNcC:
-    citations: 38
+    citations: 40
     title: Recovering trace links between software documentation and code
     year: '2024'
   fC9DrioAAAAJ:r0BpntZqJG4C:
